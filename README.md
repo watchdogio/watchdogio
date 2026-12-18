@@ -1,12 +1,12 @@
 [![Watchdog.io — Live analytics. Data you own.](./watchdog.svg)](https://watchdog.io/)
 
 <p align="center">
-  <strong><a href="https://app.watchdog.io/demo/all">Explore the live demo</a></strong>
-  &nbsp; · &nbsp;
+  <strong><a href="https://app.watchdog.io/demo/all">Live&nbsp;demo</a></strong>
+  ·
   <a href="https://watchdog.io/docs">Quickstart</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/watchdogio/watchdog#tracking-clients">20 integrations</a>
-  &nbsp; · &nbsp;
+  ·
+  <a href="https://github.com/watchdogio/watchdog#tracking-clients">20&nbsp;integrations</a>
+  ·
   <a href="https://watchdog.io/docs/mcp">MCP</a>
 </p>
 
@@ -33,4 +33,4 @@ LIMIT 3;
 
 The top path has **1,302 views**. The sample uses synthetic traffic and the same file format Watchdog writes to your bucket.
 
-[Browse all projects](https://github.com/watchdogio/watchdog) · [Use the CLI](https://watchdog.io/docs/cli) · [Query the reporting API](https://watchdog.io/docs/api)
+[Project index](https://github.com/watchdogio/watchdog) · [CLI](https://watchdog.io/docs/cli) · [Reporting API](https://watchdog.io/docs/api)
