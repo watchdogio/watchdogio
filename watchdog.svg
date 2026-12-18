@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title desc">
+  <title id="title">Watchdog.io · Live analytics. Data you own.</title>
+  <desc id="desc">The Watchdog wordmark alongside an illustrative five-minute activity chart.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="0.6">
+      <stop stop-color="#0b1019"/><stop offset="1" stop-color="#111d31"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="0" y1="72" y2="233" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#99caff"/><stop offset="1" stop-color="#467bed"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#9bbdff" opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="310" rx="20" fill="url(#surface)"/>
+  <rect x="495" y="15" width="590" height="280" fill="url(#dots)"/>
+  <g transform="translate(49 38) scale(.39)">
+    <g transform="translate(0 18) scale(2.97)"><path fill="#f2f6ff" d="M10 4H2v24h8v-3H6V7h4zm12 0h8v24h-8v-3h4V7h-4z"/><path fill="#f7cb67" d="M9 15h3v5H9zm5-6h4v14h-4zm6 3h3v8h-3z"/></g>
+    <path fill="#f2f6ff" d="M135.7 99 127.3 44H137.2L142 78.6Q142.4 81.4 142.7 84.7Q143.1 88.1 143.3 90.3Q143.5 88.1 144 84.7Q144.5 81.4 144.9 78.6L150.3 44H159.8L165.1 78.6Q165.5 81.4 166 84.8Q166.5 88.1 166.7 90.3Q166.9 88.1 167.4 84.7Q167.8 81.3 168.2 78.6L173.1 44H182.7L174 99H161.7L156.6 64.4Q156.2 61.6 155.7 58.3Q155.2 54.9 155 52.8Q154.7 54.9 154.3 58.3Q153.8 61.6 153.4 64.4L148.1 99ZM202.1 100Q193.6 100 188.7 95.5Q183.7 91 183.7 83.4Q183.7 75.4 189.1 71Q194.5 66.6 204.1 66.6H218.4V61.7Q218.4 57.6 215.7 55.2Q213 52.9 208.3 52.9Q204.1 52.9 201.3 54.7Q198.4 56.6 197.9 59.7H186.3Q187.2 52 193.2 47.5Q199.3 43 208.6 43Q218.6 43 224.4 48Q230.3 53 230.3 61.6V99H218.7V89.2H216.8L218.7 86.8Q218.7 92.9 214.2 96.4Q209.6 100 202.1 100ZM205.9 91Q211.4 91 214.9 88.2Q218.4 85.4 218.4 81V74.1H204.3Q200.3 74.1 198 76.4Q195.6 78.6 195.6 82.4Q195.6 86.4 198.4 88.7Q201.1 91 205.9 91ZM267 99Q259.3 99 254.9 94.7Q250.5 90.4 250.5 82.8V54.8H235.5V44H250.5V28.5H262.5V44H283.7V54.8H262.5V82.8Q262.5 88.2 267.7 88.2H282.7V99ZM314.4 100Q307.4 100 302.2 97.4Q297 94.8 294.1 89.9Q291.3 85.1 291.3 78.5V64.5Q291.3 57.8 294.1 53Q297 48.2 302.2 45.6Q307.4 43 314.4 43Q324.5 43 330.7 48.3Q336.8 53.6 337.2 62.7H325.2Q324.9 58.3 322.1 55.9Q319.2 53.4 314.4 53.4Q309.1 53.4 306.2 56.3Q303.2 59.1 303.2 64.4V78.5Q303.2 83.8 306.2 86.7Q309.1 89.6 314.4 89.6Q319.2 89.6 322.1 87.1Q324.9 84.7 325.2 80.3H337.2Q336.8 89.4 330.7 94.7Q324.5 100 314.4 100ZM344.9 99V26H356.8V44L356.6 54.5H359.7L356.6 57.3Q356.6 50.5 360.6 46.8Q364.5 43 371.4 43Q379.5 43 384.4 48.3Q389.3 53.7 389.3 62.7V99H377.4V64Q377.4 58.8 374.6 56Q371.9 53.2 367.2 53.2Q362.3 53.2 359.6 56.2Q356.8 59.1 356.8 64.5V99ZM415.6 100Q407.3 100 402.3 94.4Q397.3 88.7 397.3 79.1V64Q397.3 54.3 402.3 48.7Q407.3 43 415.6 43Q422.4 43 426.4 46.8Q430.4 50.6 430.4 57.3L427.8 54.5H430.5L430.2 41.5V26H442.1V99H430.4V88.5H427.8L430.4 85.7Q430.4 92.4 426.4 96.2Q422.4 100 415.6 100ZM419.8 89.7Q424.6 89.7 427.4 86.7Q430.2 83.8 430.2 78.5V64.5Q430.2 59.2 427.4 56.3Q424.6 53.3 419.8 53.3Q414.8 53.3 412 56.2Q409.2 59.1 409.2 64.5V78.5Q409.2 83.9 412 86.8Q414.8 89.7 419.8 89.7ZM473 99.9Q466.1 99.9 461 97.3Q455.9 94.7 453.1 89.8Q450.3 85 450.3 78.4V64.6Q450.3 58 453.1 53.2Q455.9 48.3 461 45.7Q466.1 43.1 473 43.1Q480 43.1 485.1 45.7Q490.1 48.3 492.9 53.2Q495.7 58 495.7 64.5V78.4Q495.7 85 492.9 89.8Q490.1 94.7 485.1 97.3Q480 99.9 473 99.9ZM473 89.5Q478.2 89.5 481 86.6Q483.8 83.8 483.8 78.4V64.6Q483.8 59.2 481 56.3Q478.2 53.5 473 53.5Q467.9 53.5 465.1 56.3Q462.2 59.2 462.2 64.6V78.4Q462.2 83.8 465.1 86.6Q467.9 89.5 473 89.5ZM511.3 117V107H527.9Q532.1 107 534.1 105Q536.2 103 536.2 99.1V94.5L536.4 84.2H533.8L536.4 81.8Q536.4 88.3 532.4 92Q528.5 95.7 521.7 95.7Q513.3 95.7 508.4 90.1Q503.4 84.4 503.4 74.8V63.9Q503.4 54.3 508.4 48.7Q513.3 43 521.7 43Q528.5 43 532.4 46.7Q536.4 50.4 536.4 57L533.8 54.5H536.4L536.2 44H548V99.4Q548 107.5 542.7 112.3Q537.4 117 528 117ZM525.8 85.4Q530.6 85.4 533.4 82.5Q536.2 79.5 536.2 74.3V64.5Q536.2 59.2 533.4 56.3Q530.6 53.3 525.8 53.3Q520.8 53.3 518.1 56.2Q515.4 59.1 515.4 64.5V74.3Q515.4 79.6 518.1 82.5Q520.8 85.4 525.8 85.4Z"/>
+    <path fill="#f7cb67" d="M579 100Q575.2 100 573 97.8Q570.7 95.6 570.7 91.9Q570.7 88 573 85.7Q575.2 83.4 579 83.4Q582.8 83.4 585 85.7Q587.3 88 587.3 91.9Q587.3 95.6 585 97.8Q582.8 100 579 100ZM610.5 99V90.8H630V52.2H613V44H639V90.8H657.5V99ZM633.5 34.1Q630.2 34.1 628.3 32.4Q626.4 30.7 626.4 27.8Q626.4 24.8 628.3 23Q630.2 21.3 633.5 21.3Q636.8 21.3 638.7 23Q640.6 24.8 640.6 27.8Q640.6 30.7 638.7 32.4Q636.8 34.1 633.5 34.1ZM685 99.8Q678.4 99.8 673.6 97.3Q668.8 94.8 666.1 90Q663.5 85.3 663.5 78.8V64.2Q663.5 57.6 666.1 52.9Q668.8 48.2 673.6 45.7Q678.4 43.2 685 43.2Q691.6 43.2 696.4 45.7Q701.2 48.2 703.9 52.9Q706.5 57.6 706.5 64.1V78.8Q706.5 85.3 703.9 90Q701.2 94.8 696.4 97.3Q691.6 99.8 685 99.8ZM685 91.8Q690.9 91.8 694.2 88.5Q697.5 85.2 697.5 78.8V64.2Q697.5 57.8 694.2 54.5Q690.9 51.2 685 51.2Q679.2 51.2 675.9 54.5Q672.5 57.8 672.5 64.2V78.8Q672.5 85.2 675.9 88.5Q679.2 91.8 685 91.8Z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59" letter-spacing="-2.5">
+    <text x="49" y="167" fill="#f4f7ff">Live analytics.</text>
+    <text x="49" y="235" fill="#f7cb67">Data you own.</text>
+  </g>
+  <g fill="none">
+    <path stroke="#273855" d="M548 95h490M548 141h490M548 187h490M548 233h490"/>
+    <path d="M552 233v-27" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M552 206v-4" stroke="#b69bff" stroke-width="8"/>
+    <path d="M564 233v-37" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M564 196v-5" stroke="#b69bff" stroke-width="8"/>
+    <path d="M576 233v-31" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M576 202v-6" stroke="#b69bff" stroke-width="8"/>
+    <path d="M588 233v-34" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M588 199v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M600 233v-51" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M600 182v-9" stroke="#b69bff" stroke-width="8"/>
+    <path d="M612 233v-45" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M612 188v-4" stroke="#b69bff" stroke-width="8"/>
+    <path d="M624 233v-41" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M624 192v-5" stroke="#b69bff" stroke-width="8"/>
+    <path d="M636 233v-29" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M636 204v-6" stroke="#b69bff" stroke-width="8"/>
+    <path d="M648 233v-39" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M648 194v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M660 233v-54" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M660 179v-9" stroke="#b69bff" stroke-width="8"/>
+    <path d="M672 233v-56" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M672 177v-5" stroke="#b69bff" stroke-width="8"/>
+    <path d="M684 233v-70" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M684 163v-6" stroke="#b69bff" stroke-width="8"/>
+    <path d="M696 233v-50" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M696 183v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M708 233v-43" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M708 190v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M720 233v-36" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M720 197v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M732 233v-34" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M732 199v-4" stroke="#b69bff" stroke-width="8"/>
+    <path d="M744 233v-45" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M744 188v-5" stroke="#b69bff" stroke-width="8"/>
+    <path d="M756 233v-49" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M756 184v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M768 233v-35" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M768 198v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M780 233v-56" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M780 177v-9" stroke="#b69bff" stroke-width="8"/>
+    <path d="M792 233v-77" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M792 156v-5" stroke="#b69bff" stroke-width="8"/>
+    <path d="M804 233v-92" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M804 141v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M816 233v-73" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M816 160v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M828 233v-68" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M828 165v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M840 233v-59" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M840 174v-9" stroke="#b69bff" stroke-width="8"/>
+    <path d="M852 233v-82" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M852 151v-6" stroke="#b69bff" stroke-width="8"/>
+    <path d="M864 233v-105" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M864 128v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M876 233v-86" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M876 147v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M888 233v-73" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M888 160v-9" stroke="#b69bff" stroke-width="8"/>
+    <path d="M900 233v-65" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M900 168v-10" stroke="#b69bff" stroke-width="8"/>
+    <path d="M912 233v-73" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M912 160v-5" stroke="#b69bff" stroke-width="8"/>
+    <path d="M924 233v-87" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M924 146v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M936 233v-100" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M936 133v-9" stroke="#b69bff" stroke-width="8"/>
+    <path d="M948 233v-119" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M948 114v-10" stroke="#b69bff" stroke-width="8"/>
+    <path d="M960 233v-104" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M960 129v-11" stroke="#b69bff" stroke-width="8"/>
+    <path d="M972 233v-131" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M972 102v-7" stroke="#b69bff" stroke-width="8"/>
+    <path d="M984 233v-113" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M984 120v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M996 233v-99" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M996 134v-8" stroke="#b69bff" stroke-width="8"/>
+    <path d="M1008 233v-106" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M1008 127v-10" stroke="#b69bff" stroke-width="8"/>
+    <path d="M1020 233v-123" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M1020 110v-12" stroke="#b69bff" stroke-width="8"/>
+    <path d="M1032 233v-139" stroke="url(#blue)" stroke-width="8"/>
+    <path d="M1032 94v-8" stroke="#b69bff" stroke-width="8"/>
+  </g>
+  <circle cx="556" cy="56" r="12" fill="#4de0bb" opacity=".14"/>
+  <circle cx="556" cy="56" r="6" fill="#4de0bb"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="17">
+    <text x="580" y="62" fill="#64e8c7" font-weight="bold" letter-spacing="2">ACTIVITY</text>
+    <text x="548" y="263" fill="#aebfdc">−5m</text>
+    <text x="1038" y="263" text-anchor="end" fill="#aebfdc">Now</text>
+  </g>
+</svg>
